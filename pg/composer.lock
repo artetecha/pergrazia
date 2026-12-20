@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "artetecha/publishing-desk",
-            "version": "v0.2.0",
+            "version": "v0.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/artetecha/publishing-desk.git",
-                "reference": "53a2ee5865c752706ecc8f7d43c7df57abf996a3"
+                "reference": "09d3c258c841edff60e23f7d3d2ceea82b7976d5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/artetecha/publishing-desk/zipball/53a2ee5865c752706ecc8f7d43c7df57abf996a3",
-                "reference": "53a2ee5865c752706ecc8f7d43c7df57abf996a3",
+                "url": "https://api.github.com/repos/artetecha/publishing-desk/zipball/09d3c258c841edff60e23f7d3d2ceea82b7976d5",
+                "reference": "09d3c258c841edff60e23f7d3d2ceea82b7976d5",
                 "shasum": ""
             },
             "require": {
@@ -60,10 +60,10 @@
             ],
             "support": {
                 "issues": "https://github.com/artetecha/publishing-desk/issues",
-                "source": "https://github.com/artetecha/publishing-desk/tree/v0.2.0"
+                "source": "https://github.com/artetecha/publishing-desk/tree/v0.2.1"
             },
-            "time": "2026-12-20T20:21:29+00:00",
-            "published-time": "2026-12-20T20:21:35+00:00"
+            "time": "2026-12-20T21:50:42+00:00",
+            "published-time": "2026-12-20T21:50:47+00:00"
         },
         {
             "name": "artetecha/upsun-wp",
