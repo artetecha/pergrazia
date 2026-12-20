@@ -26,6 +26,7 @@
   ],
   "require": {
     "php": ">=8.4",
+    "artetecha/publishing-desk": "^0.2",
     "artetecha/upsun-wp": "^1.0",
     "composer/installers": "^2.3",
     "inpsyde/wp-translation-downloader": "^2.0",
@@ -34,8 +35,8 @@
     "wpackagist-plugin/akismet": "^5.0",
     "wpackagist-plugin/contextual-category-widget": "^0.7.0",
     "wpackagist-plugin/mailchimp-for-wp": "^4.10",
-    "wpackagist-plugin/redis-cache": "^3.0",
     "wpackagist-plugin/redirection": "^5.8",
+    "wpackagist-plugin/redis-cache": "^3.0",
     "wpackagist-plugin/series": "^2.0.1",
     "wpackagist-plugin/social-pug": "^1.7.0",
     "wpackagist-plugin/wpforms-lite": "^2.0.0.2"
@@ -62,6 +63,8 @@
         "akismet",
         "contextual-category-widget",
         "mailchimp-for-wp",
+        "mcp-adapter",
+        "publishing-desk",
         "redirection",
         "redis-cache",
         "series",
@@ -96,7 +99,8 @@
     "allow-plugins": {
       "composer/installers": true,
       "inpsyde/wp-translation-downloader": true,
-      "roots/wordpress-core-installer": true
+      "roots/wordpress-core-installer": true,
+      "automattic/jetpack-autoloader": true
     },
     "platform": {
       "php": "8.4.0"

@@ -67,6 +67,12 @@ or update them from wp-admin on Upsun. The Pergrazia theme is maintained in
 `themes/pergrazia/`. Italian translations are downloaded during the Composer
 build, and the theme ships its own Italian catalogue.
 
+## Publishing Desk (MCP)
+
+[Publishing Desk](https://github.com/artetecha/publishing-desk) lets AI assistants that speak MCP save articles as drafts. Its endpoint is `https://www.pergrazia.com/wp-json/publishing-desk/mcp`. Assistants connect either by signing in with OAuth, where the user approves the connection on a consent page, or with an Application Password. Composer installs it with the [MCP Adapter](https://github.com/WordPress/mcp-adapter) plugin, and the `20261220_0001_activate_publishing_desk` migration activates both.
+
+`wp-config.php` sets `WP_MCP_AUTOLOAD` to `false`. Without it, MCP Adapter looks for an autoloader inside its own plugin directory, which a root Composer install never creates, and does not load. Its classes come from the root autoloader instead.
+
 ## Upsun runtime
 
 The `pg` application uses PHP 8.4 and relationships named `database` and

@@ -180,6 +180,13 @@ if ( ! defined( 'DISABLE_WP_CRON' ) ) {
 	define( 'DISABLE_WP_CRON', true );
 }
 
+// MCP Adapter otherwise looks for its own Jetpack autoloader inside the plugin
+// directory, which a root Composer install does not create, and stops loading.
+// Its classes come from the root autoloader required at the top of this file.
+if ( ! defined( 'WP_MCP_AUTOLOAD' ) ) {
+	define( 'WP_MCP_AUTOLOAD', false );
+}
+
 if ( ! defined( 'UPSUN_MIGRATIONS_DIR' ) ) {
 	define( 'UPSUN_MIGRATIONS_DIR', dirname( __DIR__ ) . '/migrations' );
 }
