@@ -53,6 +53,8 @@ jobs:
           test -f wordpress/wp-content/mu-plugins/pg-commentario.php
           test -f wordpress/wp-content/mu-plugins/pg-commentario-editor.js
           test -f wordpress/wp-content/object-cache.php
+          test -f wordpress/wp-content/plugins/mcp-adapter/mcp-adapter.php
+          test -f wordpress/wp-content/plugins/publishing-desk/publishing-desk.php
           test -f wordpress/wp-content/themes/pergrazia/style.css
           test -f wordpress/wp-content/themes/pergrazia/functions.php
           test "$(find wordpress/wp-content/themes -mindepth 1 -maxdepth 1 -type d | wc -l)" -eq 1
