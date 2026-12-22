@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f71b6bc3ff49b5f3e41794a4e36ea972",
+    "content-hash": "7969cdb5b8d04487cfd3686e8dcfee79",
     "packages": [
         {
             "name": "artetecha/publishing-desk",
-            "version": "v0.3.0",
+            "version": "v0.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/artetecha/publishing-desk.git",
-                "reference": "325222b2d5db71548fc012d0468e12f44f220acb"
+                "reference": "33e1d0c9236d343e4760733b4b50053175703241"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/artetecha/publishing-desk/zipball/325222b2d5db71548fc012d0468e12f44f220acb",
-                "reference": "325222b2d5db71548fc012d0468e12f44f220acb",
+                "url": "https://api.github.com/repos/artetecha/publishing-desk/zipball/33e1d0c9236d343e4760733b4b50053175703241",
+                "reference": "33e1d0c9236d343e4760733b4b50053175703241",
                 "shasum": ""
             },
             "require": {
@@ -60,10 +60,10 @@
             ],
             "support": {
                 "issues": "https://github.com/artetecha/publishing-desk/issues",
-                "source": "https://github.com/artetecha/publishing-desk/tree/v0.3.0"
+                "source": "https://github.com/artetecha/publishing-desk/tree/v0.4.0"
             },
-            "time": "2026-12-22T16:23:45+00:00",
-            "published-time": "2026-12-22T16:23:54+00:00"
+            "time": "2026-12-22T17:11:19+00:00",
+            "published-time": "2026-12-22T17:12:03+00:00"
         },
         {
             "name": "artetecha/upsun-wp",
