@@ -62,8 +62,7 @@
                 "issues": "https://github.com/artetecha/publishing-desk/issues",
                 "source": "https://github.com/artetecha/publishing-desk/tree/v0.4.0"
             },
-            "time": "2026-12-22T17:11:19+00:00",
-            "published-time": "2026-12-22T17:12:03+00:00"
+            "time": "2026-12-22T17:11:19+00:00"
         },
         {
             "name": "artetecha/upsun-wp",
@@ -174,8 +173,7 @@
             "support": {
                 "source": "https://github.com/Automattic/jetpack-autoloader/tree/v6.0.4"
             },
-            "time": "2026-11-16T15:45:09+00:00",
-            "published-time": "2026-11-16T15:45:28+00:00"
+            "time": "2026-11-16T15:45:09+00:00"
         },
         {
             "name": "composer/installers",
@@ -391,8 +389,7 @@
                 "issues": "https://github.com/dflydev/dflydev-dot-access-data/issues",
                 "source": "https://github.com/dflydev/dflydev-dot-access-data/tree/v3.0.3"
             },
-            "time": "2024-07-08T12:26:09+00:00",
-            "published-time": "2024-07-08T12:27:13+00:00"
+            "time": "2024-07-08T12:26:09+00:00"
         },
         {
             "name": "inpsyde/wp-translation-downloader",
@@ -557,8 +554,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-18T04:09:16+00:00",
-            "published-time": "2026-12-18T04:16:28+00:00"
+            "time": "2026-12-18T04:09:16+00:00"
         },
         {
             "name": "league/config",
@@ -640,8 +636,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2022-12-11T20:36:23+00:00",
-            "published-time": "2022-12-11T20:36:45+00:00"
+            "time": "2022-12-11T20:36:23+00:00"
         },
         {
             "name": "nette/schema",
@@ -708,8 +703,7 @@
                 "issues": "https://github.com/nette/schema/issues",
                 "source": "https://github.com/nette/schema/tree/v1.4.0"
             },
-            "time": "2026-10-22T02:12:50+00:00",
-            "published-time": "2026-10-22T02:14:45+00:00"
+            "time": "2026-10-22T02:12:50+00:00"
         },
         {
             "name": "nette/utils",
@@ -800,8 +794,7 @@
                 "issues": "https://github.com/nette/utils/issues",
                 "source": "https://github.com/nette/utils/tree/v4.1.6"
             },
-            "time": "2026-10-20T17:07:56+00:00",
-            "published-time": "2026-10-20T17:48:30+00:00"
+            "time": "2026-10-20T17:07:56+00:00"
         },
         {
             "name": "platformsh/config-reader",
@@ -894,8 +887,7 @@
                 "issues": "https://github.com/php-fig/event-dispatcher/issues",
                 "source": "https://github.com/php-fig/event-dispatcher/tree/1.0.0"
             },
-            "time": "2019-01-08T18:20:26+00:00",
-            "published-time": "2019-03-25T15:31:44+00:00"
+            "time": "2019-01-08T18:20:26+00:00"
         },
         {
             "name": "roots/wordpress",
@@ -1147,8 +1139,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-16T14:15:10+00:00",
-            "published-time": "2026-11-04T11:25:34+00:00"
+            "time": "2026-09-16T14:15:10+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -1232,8 +1223,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:50:05+00:00",
-            "published-time": "2026-09-30T10:23:35+00:00"
+            "time": "2026-09-25T15:50:05+00:00"
         },
         {
             "name": "wordpress/mcp-adapter",
@@ -1304,8 +1294,7 @@
                 "issues": "https://github.com/wordpress/mcp-adapter/issues",
                 "source": "https://github.com/wordpress/mcp-adapter"
             },
-            "time": "2026-12-16T13:10:40+00:00",
-            "published-time": "2026-12-16T13:27:12+00:00"
+            "time": "2026-12-16T13:10:40+00:00"
         },
         {
             "name": "wordpress/php-mcp-schema",
@@ -1352,8 +1341,7 @@
                 "php",
                 "schema"
             ],
-            "time": "2026-09-11T10:17:52+00:00",
-            "published-time": "2026-09-11T10:18:17+00:00"
+            "time": "2026-09-11T10:17:52+00:00"
         },
         {
             "name": "wpackagist-plugin/akismet",
@@ -1429,15 +1417,15 @@
         },
         {
             "name": "wpackagist-plugin/redis-cache",
-            "version": "3.1.1",
+            "version": "3.1.2",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/redis-cache/",
-                "reference": "tags/3.1.1"
+                "reference": "tags/3.1.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/redis-cache.3.1.1.zip"
+                "url": "https://downloads.wordpress.org/plugin/redis-cache.3.1.2.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -1513,5 +1501,5 @@
     "platform-overrides": {
         "php": "8.4.0"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
